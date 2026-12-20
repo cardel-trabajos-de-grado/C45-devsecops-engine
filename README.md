@@ -16,6 +16,8 @@
 
 **Página del trabajo:** https://cardel.github.io/trabajos/c45.html
 
+**Versión web:** https://cardel-trabajos-de-grado.github.io/C45-devsecops-web/
+
 ---
 
 ## ¿Qué es?
